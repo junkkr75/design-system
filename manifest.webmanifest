@@ -1,0 +1,52 @@
+{
+  "name": "Design System",
+  "short_name": "Design System",
+  "description": "The shared design system for our game-engine tools: navy structure, candy buttons, Fredoka and Nunito type, sliders, toggles, inputs, cards and design tokens \u2014 playful and serious, one system, every tool.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10142e",
+  "theme_color": "#10142e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Design System component library"
+    }
+  ],
+  "categories": [
+    "developer",
+    "productivity"
+  ],
+  "lang": "en",
+  "dir": "ltr"
+}
